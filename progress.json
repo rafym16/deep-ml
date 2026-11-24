@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-01T04:06:53.359Z",
+  "generated_at": "2026-12-01T04:07:41.282Z",
   "items": {
     "problem:880": {
       "kind": "problem",
@@ -1176,6 +1176,32 @@
       "path": "problems/0100-implement-the-softsign-activation-function",
       "first_solved_at": "2026-12-01T04:06:52.115Z",
       "last_pushed_at": "2026-12-01T04:06:52.115Z",
+      "language": "python",
+      "lines": 13
+    },
+    "problem:71": {
+      "kind": "problem",
+      "id": "71",
+      "title": "Calculate Root Mean Square Error (RMSE)",
+      "difficulty": "easy",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/71",
+      "path": "problems/0071-calculate-root-mean-square-error-rmse",
+      "first_solved_at": "2026-11-24T02:35:42.352Z",
+      "last_pushed_at": "2026-11-24T02:35:42.352Z",
+      "language": "python",
+      "lines": 12
+    },
+    "problem:1128": {
+      "kind": "problem",
+      "id": "1128",
+      "title": "Handle Missing Data in pandas (dropna/fillna)",
+      "difficulty": "easy",
+      "category": "Pandas",
+      "url": "https://www.deep-ml.com/problems/1128",
+      "path": "problems/1128-handle-missing-data-in-pandas-dropna-fillna",
+      "first_solved_at": "2026-11-24T03:14:19.333Z",
+      "last_pushed_at": "2026-11-24T03:14:19.333Z",
       "language": "python",
       "lines": 13
     }
