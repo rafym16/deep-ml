@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**91** solved · 82 problems · 0 labs · 9 math
+**92** solved · 83 problems · 0 labs · 9 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -45,6 +45,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement Polynomial Kernel Function](https://www.deep-ml.com/problems/281) | easy | 2026-01-09 | [solution](problems/0281-implement-polynomial-kernel-function) |
 | [Implement Precision Metric](https://www.deep-ml.com/problems/46) | easy | 2026-01-07 | [solution](problems/0046-implement-precision-metric) |
 | [Implement Recall Metric in Binary Classification](https://www.deep-ml.com/problems/52) | easy | 2026-07-28 | [solution](problems/0052-implement-recall-metric-in-binary-classification) |
+| [Implement the Softsign Activation Function](https://www.deep-ml.com/problems/100) | easy | 2026-12-01 | [solution](problems/0100-implement-the-softsign-activation-function) |
 | [Incremental Mean for Online Reward Estimation](https://www.deep-ml.com/problems/159) | easy | 2026-03-26 | [solution](problems/0159-incremental-mean-for-online-reward-estimation) |
 | [L2 Normalization Along an Axis](https://www.deep-ml.com/problems/1022) | easy | 2026-09-30 | [solution](problems/1022-l2-normalization-along-an-axis) |
 | [Linear Kernel Function](https://www.deep-ml.com/problems/45) | easy | 2026-01-09 | [solution](problems/0045-linear-kernel-function) |
